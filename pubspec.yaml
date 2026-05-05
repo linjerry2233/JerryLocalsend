@@ -1,0 +1,42 @@
+name: localsend
+description: LAN fast file transfer app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  file_picker: ^6.1.1
+  path_provider: ^2.1.2
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4
+  shelf_static: ^1.1.2
+  multicast_dns: ^0.3.2+4
+  network_info_plus: ^4.1.0
+  permission_handler: ^11.2.0
+  http: ^1.2.0
+  dio: ^5.4.0
+  uuid: ^4.3.3
+  file_selector: ^1.0.3
+  desktop_window: ^0.4.0
+  qr_flutter: ^4.1.0
+  shelf_multipart: ^2.0.0
+  shared_preferences: ^2.2.2
+  crypto: ^3.0.3
+  encrypt: ^5.0.3
+  pointycastle: ^3.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/certs/
